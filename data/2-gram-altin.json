@@ -1,0 +1,4400 @@
+{
+  "asset_key": "2-gram-altin",
+  "date_range": {
+    "start": "2015-10-20T13:27:36.053743",
+    "end": "2025-10-17T13:27:36.053743",
+    "days": 439
+  },
+  "archive": [
+    {
+      "update_date": 1722805200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2701.26256,
+      "close_try": 2701.26256,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1722891600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2674.055339,
+      "close_try": 2674.055339,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1722978000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2638.709105,
+      "close_try": 2638.709105,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723064400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2731.273445,
+      "close_try": 2731.273445,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723150800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2739.789893,
+      "close_try": 2739.789893,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723237200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2739.755259,
+      "close_try": 2739.755259,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723323600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2738.963422,
+      "close_try": 2738.963422,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723410000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2789.606358,
+      "close_try": 2789.606358,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723496400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2775.711322,
+      "close_try": 2775.711322,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723582800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2771.063901,
+      "close_try": 2771.063901,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723669200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2781.383003,
+      "close_try": 2781.383003,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723755600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2846.364942,
+      "close_try": 2846.364942,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723842000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2846.89932,
+      "close_try": 2846.89932,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1723928400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2846.89932,
+      "close_try": 2846.89932,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724014800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2828.655729,
+      "close_try": 2828.655729,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724101200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2860.529256,
+      "close_try": 2860.529256,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724187600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2869.719821,
+      "close_try": 2869.719821,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724274000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2835.97275,
+      "close_try": 2835.97275,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724360400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2876.118372,
+      "close_try": 2876.118372,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724446800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2876.299078,
+      "close_try": 2876.299078,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724533200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2876.299078,
+      "close_try": 2876.299078,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724619600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2877.095586,
+      "close_try": 2877.095586,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724706000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2871.311123,
+      "close_try": 2871.311123,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724792400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2791.456903,
+      "close_try": 2791.456903,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724878800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2871.236787,
+      "close_try": 2871.236787,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1724965200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2851.204602,
+      "close_try": 2851.204602,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725051600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2851.021185,
+      "close_try": 2851.021185,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725138000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2851.021185,
+      "close_try": 2851.021185,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725224400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2836.065578,
+      "close_try": 2836.065578,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725310800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2834.498735,
+      "close_try": 2834.498735,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725397200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2845.6175,
+      "close_try": 2845.6175,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725483600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2861.288308,
+      "close_try": 2861.288308,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725570000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2837.769304,
+      "close_try": 2837.769304,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725656400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2837.653969,
+      "close_try": 2837.653969,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725742800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2837.653969,
+      "close_try": 2837.653969,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725829200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2862.522451,
+      "close_try": 2862.522451,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1725915600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2871.61868,
+      "close_try": 2871.61868,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726002000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2862.285346,
+      "close_try": 2862.285346,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726088400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2915.455986,
+      "close_try": 2915.455986,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726174800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2938.014972,
+      "close_try": 2938.014972,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726261200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2937.49525,
+      "close_try": 2937.49525,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726347600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2937.49525,
+      "close_try": 2937.49525,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726434000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2942.349115,
+      "close_try": 2942.349115,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726520400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2935.818546,
+      "close_try": 2935.818546,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726606800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2921.014299,
+      "close_try": 2921.014299,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726693200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2947.090714,
+      "close_try": 2947.090714,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726779600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2998.587142,
+      "close_try": 2998.587142,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726866000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2998.369096,
+      "close_try": 2998.369096,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1726952400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2998.369096,
+      "close_try": 2998.369096,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727038800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3007.506093,
+      "close_try": 3007.506093,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727125200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3038.43671,
+      "close_try": 3038.43671,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727211600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3040.73148,
+      "close_try": 3040.73148,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727298000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3057.07241,
+      "close_try": 3057.07241,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727384400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3042.523722,
+      "close_try": 3042.523722,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727470800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3043.481671,
+      "close_try": 3043.481671,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727557200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3043.481671,
+      "close_try": 3043.481671,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727643600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3019.682576,
+      "close_try": 3019.682576,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727730000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3051.296435,
+      "close_try": 3051.296435,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727816400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3048.756556,
+      "close_try": 3048.756556,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727902800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3041.183141,
+      "close_try": 3041.183141,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1727989200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3046.217833,
+      "close_try": 3046.217833,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728075600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3047.108426,
+      "close_try": 3047.108426,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728162000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3047.108426,
+      "close_try": 3047.108426,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728248400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3032.920218,
+      "close_try": 3032.920218,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728334800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3009.789385,
+      "close_try": 3009.789385,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728421200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2992.146961,
+      "close_try": 2992.146961,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728507600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3013.168343,
+      "close_try": 3013.168343,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728594000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3070.12275,
+      "close_try": 3070.12275,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728680400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3071.349651,
+      "close_try": 3071.349651,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728766800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3071.349651,
+      "close_try": 3071.349651,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728853200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3048.494376,
+      "close_try": 3048.494376,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1728939600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2994.378401,
+      "close_try": 2994.378401,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729026000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3068.985707,
+      "close_try": 3068.985707,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729112400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3094.993141,
+      "close_try": 3094.993141,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729198800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3139.52849,
+      "close_try": 3139.52849,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729285200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3139.893238,
+      "close_try": 3139.893238,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729371600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3139.893238,
+      "close_try": 3139.893238,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729458000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3131.802291,
+      "close_try": 3131.802291,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729544400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3165.653779,
+      "close_try": 3165.653779,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729630800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3137.585992,
+      "close_try": 3137.585992,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729717200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3156.682898,
+      "close_try": 3156.682898,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729803600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3179.005781,
+      "close_try": 3179.005781,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729890000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3179.095473,
+      "close_try": 3179.095473,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1729976400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3179.095473,
+      "close_try": 3179.095473,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730062800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3172.930392,
+      "close_try": 3172.930392,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730149200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3209.761188,
+      "close_try": 3209.761188,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730235600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3192.915108,
+      "close_try": 3192.915108,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730322000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3147.3827,
+      "close_try": 3147.3827,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730408400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3162.377916,
+      "close_try": 3162.377916,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730494800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3161.342316,
+      "close_try": 3161.342316,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730581200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3162.231833,
+      "close_try": 3162.231833,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730667600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3140.419462,
+      "close_try": 3140.419462,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730754000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3168.604058,
+      "close_try": 3168.604058,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730840400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3054.263877,
+      "close_try": 3054.263877,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1730926800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3093.091514,
+      "close_try": 3093.091514,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731013200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3114.111398,
+      "close_try": 3114.111398,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731099600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3112.623174,
+      "close_try": 3112.623174,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731186000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3112.623174,
+      "close_try": 3112.623174,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731272400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3026.229734,
+      "close_try": 3026.229734,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731358800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3001.207294,
+      "close_try": 3001.207294,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731445200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2960.888792,
+      "close_try": 2960.888792,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731531600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2953.532864,
+      "close_try": 2953.532864,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731618000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2965.907813,
+      "close_try": 2965.907813,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731704400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2965.539476,
+      "close_try": 2965.539476,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731790800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2965.539476,
+      "close_try": 2965.539476,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731877200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3023.357952,
+      "close_try": 3023.357952,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1731963600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3044.717733,
+      "close_try": 3044.717733,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732050000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3053.311034,
+      "close_try": 3053.311034,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732136400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3088.579493,
+      "close_try": 3088.579493,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732222800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3142.989134,
+      "close_try": 3142.989134,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732309200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3155.483476,
+      "close_try": 3155.483476,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732395600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3155.483476,
+      "close_try": 3155.483476,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732482000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3046.678521,
+      "close_try": 3046.678521,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732568400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2994.594326,
+      "close_try": 2994.594326,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732654800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 2998.365936,
+      "close_try": 2998.365936,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732741200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3065.480199,
+      "close_try": 3065.480199,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732827600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3096.713607,
+      "close_try": 3096.713607,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1732914000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3097.620595,
+      "close_try": 3097.620595,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733000400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3098.873101,
+      "close_try": 3098.873101,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733086800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3061.428498,
+      "close_try": 3061.428498,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733173200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3068.25795,
+      "close_try": 3068.25795,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733259600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3068.644629,
+      "close_try": 3068.644629,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733346000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3053.249312,
+      "close_try": 3053.249312,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733432400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3071.444556,
+      "close_try": 3071.444556,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733518800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3072.452765,
+      "close_try": 3072.452765,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733605200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3072.452765,
+      "close_try": 3072.452765,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733691600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3103.606716,
+      "close_try": 3103.606716,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733778000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3145.348165,
+      "close_try": 3145.348165,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733864400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3166.823252,
+      "close_try": 3166.823252,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1733950800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3134.72504,
+      "close_try": 3134.72504,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734037200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3083.509361,
+      "close_try": 3083.509361,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734123600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3086.691521,
+      "close_try": 3086.691521,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734210000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3086.691521,
+      "close_try": 3086.691521,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734296400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3099.623483,
+      "close_try": 3099.623483,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734382800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3031.207034,
+      "close_try": 3031.207034,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734469200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3041.726553,
+      "close_try": 3041.726553,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734555600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3047.390647,
+      "close_try": 3047.390647,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734642000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3085.342305,
+      "close_try": 3085.342305,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734728400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3085.153007,
+      "close_try": 3085.153007,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734814800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3085.153007,
+      "close_try": 3085.153007,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734901200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3073.483843,
+      "close_try": 3073.483843,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1734987600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3076.497671,
+      "close_try": 3076.497671,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735074000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3061.590647,
+      "close_try": 3061.590647,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735160400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3075.63428,
+      "close_try": 3075.63428,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735246800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3059.468219,
+      "close_try": 3059.468219,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735333200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3066.686801,
+      "close_try": 3066.686801,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735419600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3066.686801,
+      "close_try": 3066.686801,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735506000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3057.412528,
+      "close_try": 3057.412528,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735592400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3083.97441,
+      "close_try": 3083.97441,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735678800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3086.029061,
+      "close_try": 3086.029061,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735765200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3119.504563,
+      "close_try": 3119.504563,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735851600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3088.505979,
+      "close_try": 3088.505979,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1735938000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3090.090392,
+      "close_try": 3090.090392,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736024400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3090.090392,
+      "close_try": 3090.090392,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736110800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3114.371465,
+      "close_try": 3114.371465,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736197200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3120.55112,
+      "close_try": 3120.55112,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736283600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3138.977002,
+      "close_try": 3138.977002,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736370000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3146.019917,
+      "close_try": 3146.019917,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736456400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3176.032755,
+      "close_try": 3176.032755,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736542800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3175.949262,
+      "close_try": 3175.949262,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736629200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3175.949262,
+      "close_try": 3175.949262,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736715600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3151.560885,
+      "close_try": 3151.560885,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736802000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3202.831099,
+      "close_try": 3202.831099,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736888400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3207.277261,
+      "close_try": 3207.277261,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1736974800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3230.672675,
+      "close_try": 3230.672675,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737061200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3237.697058,
+      "close_try": 3237.697058,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737147600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3240.407179,
+      "close_try": 3240.407179,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737234000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3240.407179,
+      "close_try": 3240.407179,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737320400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3231.340137,
+      "close_try": 3231.340137,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737406800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3276.235063,
+      "close_try": 3276.235063,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737493200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3286.415794,
+      "close_try": 3286.415794,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737579600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3285.041146,
+      "close_try": 3285.041146,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737666000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3333.297533,
+      "close_try": 3333.297533,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737752400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3332.343247,
+      "close_try": 3332.343247,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737838800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3332.343247,
+      "close_try": 3332.343247,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1737925200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3285.366576,
+      "close_try": 3285.366576,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738011600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3317.970624,
+      "close_try": 3317.970624,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738098000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3305.173467,
+      "close_try": 3305.173467,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738184400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3352.003826,
+      "close_try": 3352.003826,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738270800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3368.071314,
+      "close_try": 3368.071314,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738357200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3367.495562,
+      "close_try": 3367.495562,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738443600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3370.036247,
+      "close_try": 3370.036247,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738530000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3385.572864,
+      "close_try": 3385.572864,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738616400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3428.148628,
+      "close_try": 3428.148628,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738702800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3439.842809,
+      "close_try": 3439.842809,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738789200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3441.246338,
+      "close_try": 3441.246338,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738875600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3438.045766,
+      "close_try": 3438.045766,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1738962000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3439.658927,
+      "close_try": 3439.658927,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739048400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3439.658927,
+      "close_try": 3439.658927,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739134800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3506.205113,
+      "close_try": 3506.205113,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739221200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3501.144451,
+      "close_try": 3501.144451,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739307600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3509.877992,
+      "close_try": 3509.877992,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739394000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3539.875981,
+      "close_try": 3539.875981,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739480400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3499.785266,
+      "close_try": 3499.785266,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739566800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3497.28722,
+      "close_try": 3497.28722,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739653200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3497.28722,
+      "close_try": 3497.28722,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739739600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3518.122254,
+      "close_try": 3518.122254,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739826000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3565.553077,
+      "close_try": 3565.553077,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739912400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3571.132858,
+      "close_try": 3571.132858,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1739998800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3570.496594,
+      "close_try": 3570.496594,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740085200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3583.704536,
+      "close_try": 3583.704536,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740171600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3584.438564,
+      "close_try": 3584.438564,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740258000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3584.438564,
+      "close_try": 3584.438564,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740344400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3601.695714,
+      "close_try": 3601.695714,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740430800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3536.648724,
+      "close_try": 3536.648724,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740517200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3540.071594,
+      "close_try": 3540.071594,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740603600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3488.031173,
+      "close_try": 3488.031173,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740690000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3491.442672,
+      "close_try": 3491.442672,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740776400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3498.480439,
+      "close_try": 3498.480439,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740862800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3498.480439,
+      "close_try": 3498.480439,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1740949200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3507.071056,
+      "close_try": 3507.071056,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741035600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3546.945288,
+      "close_try": 3546.945288,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741122000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3553.424803,
+      "close_try": 3553.424803,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741208400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3536.13791,
+      "close_try": 3536.13791,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741294800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3558.153959,
+      "close_try": 3558.153959,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741381200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3562.473652,
+      "close_try": 3562.473652,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741467600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3562.473652,
+      "close_try": 3562.473652,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741554000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3526.604549,
+      "close_try": 3526.604549,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741640400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3565.267651,
+      "close_try": 3565.267651,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741726800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3584.223844,
+      "close_try": 3584.223844,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741813200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3656.894198,
+      "close_try": 3656.894198,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741899600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3665.650049,
+      "close_try": 3665.650049,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1741986000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3665.279427,
+      "close_try": 3665.279427,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742072400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3664.602944,
+      "close_try": 3664.602944,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742158800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3670.281217,
+      "close_try": 3670.281217,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742245200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3730.172838,
+      "close_try": 3730.172838,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742331600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3918.087818,
+      "close_try": 3918.087818,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742418000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3870.322714,
+      "close_try": 3870.322714,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742504400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3891.102778,
+      "close_try": 3891.102778,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742590800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3891.034754,
+      "close_try": 3891.034754,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742677200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3871.471985,
+      "close_try": 3871.471985,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742763600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3843.384138,
+      "close_try": 3843.384138,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742850000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3853.566893,
+      "close_try": 3853.566893,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1742936400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3862.573983,
+      "close_try": 3862.573983,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743022800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3864.54049,
+      "close_try": 3864.54049,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743109200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3919.932563,
+      "close_try": 3919.932563,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743195600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3921.149977,
+      "close_try": 3921.149977,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743282000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3920.151212,
+      "close_try": 3920.151212,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743368400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3968.20067,
+      "close_try": 3968.20067,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743454800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3956.299991,
+      "close_try": 3956.299991,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743541200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3965.825334,
+      "close_try": 3965.825334,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743627600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3938.169773,
+      "close_try": 3938.169773,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743714000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3866.231821,
+      "close_try": 3866.231821,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743800400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3865.333536,
+      "close_try": 3865.333536,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743886800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3865.333536,
+      "close_try": 3865.333536,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1743973200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3768.433832,
+      "close_try": 3768.433832,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744059600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3769.066911,
+      "close_try": 3769.066911,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744146000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 3896.98241,
+      "close_try": 3896.98241,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744232400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4014.618348,
+      "close_try": 4014.618348,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744318800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4100.221491,
+      "close_try": 4100.221491,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744405200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4100.725175,
+      "close_try": 4100.725175,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744491600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4100.515483,
+      "close_try": 4100.515483,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744578000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4059.680044,
+      "close_try": 4059.680044,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744664400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4089.893426,
+      "close_try": 4089.893426,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744750800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4239.309381,
+      "close_try": 4239.309381,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744837200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4216.418512,
+      "close_try": 4216.418512,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1744923600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4231.099564,
+      "close_try": 4231.099564,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745010000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4231.099564,
+      "close_try": 4231.099564,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745096400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4231.099564,
+      "close_try": 4231.099564,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745182800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4350.149668,
+      "close_try": 4350.149668,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745269200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4301.86422,
+      "close_try": 4301.86422,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745355600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4186.239215,
+      "close_try": 4186.239215,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745442000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4264.680439,
+      "close_try": 4264.680439,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745528400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4241.094382,
+      "close_try": 4241.094382,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745614800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4241.477581,
+      "close_try": 4241.477581,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745701200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4241.477581,
+      "close_try": 4241.477581,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745787600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4269.898453,
+      "close_try": 4269.898453,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745874000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4255.821297,
+      "close_try": 4255.821297,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1745960400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4219.822699,
+      "close_try": 4219.822699,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746046800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4155.419323,
+      "close_try": 4155.419323,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746133200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4158.232411,
+      "close_try": 4158.232411,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746219600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4158.125277,
+      "close_try": 4158.125277,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746306000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4158.125277,
+      "close_try": 4158.125277,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746392400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4273.991645,
+      "close_try": 4273.991645,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746478800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4332.258241,
+      "close_try": 4332.258241,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746565200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4322.111895,
+      "close_try": 4322.111895,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746651600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4243.067893,
+      "close_try": 4243.067893,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746738000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4286.167426,
+      "close_try": 4286.167426,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746824400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4284.420264,
+      "close_try": 4284.420264,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746910800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4284.420264,
+      "close_try": 4284.420264,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1746997200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4172.450742,
+      "close_try": 4172.450742,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747083600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4190.476934,
+      "close_try": 4190.476934,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747170000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4091.12664,
+      "close_try": 4091.12664,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747256400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4181.924983,
+      "close_try": 4181.924983,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747342800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4166.9373,
+      "close_try": 4166.9373,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747429200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4165.852532,
+      "close_try": 4165.852532,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747515600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4165.852532,
+      "close_try": 4165.852532,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747602000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4195.482124,
+      "close_try": 4195.482124,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747688400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4258.805519,
+      "close_try": 4258.805519,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747774800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4295.139569,
+      "close_try": 4295.139569,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747861200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4271.355129,
+      "close_try": 4271.355129,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1747947600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4366.399235,
+      "close_try": 4366.399235,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748034000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4365.919313,
+      "close_try": 4365.919313,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748120400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4362.550967,
+      "close_try": 4362.550967,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748206800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4335.7944,
+      "close_try": 4335.7944,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748293200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4292.003642,
+      "close_try": 4292.003642,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748379600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4284.042107,
+      "close_try": 4284.042107,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748466000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4320.928592,
+      "close_try": 4320.928592,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748552400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4300.012931,
+      "close_try": 4300.012931,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748638800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4299.870544,
+      "close_try": 4299.870544,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748725200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4302.691458,
+      "close_try": 4302.691458,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748811600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4415.728235,
+      "close_try": 4415.728235,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748898000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4383.254354,
+      "close_try": 4383.254354,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1748984400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4403.940185,
+      "close_try": 4403.940185,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749070800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4374.268209,
+      "close_try": 4374.268209,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749157200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4313.379175,
+      "close_try": 4313.379175,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749243600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4311.947644,
+      "close_try": 4311.947644,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749330000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4311.947644,
+      "close_try": 4311.947644,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749416400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4341.342602,
+      "close_try": 4341.342602,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749502800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4328.594198,
+      "close_try": 4328.594198,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749589200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4370.413143,
+      "close_try": 4370.413143,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749675600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4443.100597,
+      "close_try": 4443.100597,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749762000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4556.788866,
+      "close_try": 4556.788866,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749848400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4556.906189,
+      "close_try": 4556.906189,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1749934800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4556.906189,
+      "close_try": 4556.906189,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750021200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4431.724167,
+      "close_try": 4431.724167,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750107600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4444.226849,
+      "close_try": 4444.226849,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750194000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4438.990151,
+      "close_try": 4438.990151,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750280400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4435.075171,
+      "close_try": 4435.075171,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750366800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4453.420635,
+      "close_try": 4453.420635,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750453200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4452.667075,
+      "close_try": 4452.667075,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750539600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4455.937088,
+      "close_try": 4455.937088,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750626000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4512.859691,
+      "close_try": 4512.859691,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750712400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4383.101459,
+      "close_try": 4383.101459,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750798800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4410.617513,
+      "close_try": 4410.617513,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750885200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4407.892663,
+      "close_try": 4407.892663,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1750971600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4373.461778,
+      "close_try": 4373.461778,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751058000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4374.359355,
+      "close_try": 4374.359355,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751144400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4374.359355,
+      "close_try": 4374.359355,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751230800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4380.288922,
+      "close_try": 4380.288922,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751317200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4430.22848,
+      "close_try": 4430.22848,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751403600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4438.536366,
+      "close_try": 4438.536366,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751490000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4410.690793,
+      "close_try": 4410.690793,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751576400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4445.220403,
+      "close_try": 4445.220403,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751662800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4445.220403,
+      "close_try": 4445.220403,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751749200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4457.106019,
+      "close_try": 4457.106019,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751835600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4443.223058,
+      "close_try": 4443.223058,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1751922000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4399.371575,
+      "close_try": 4399.371575,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752008400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4418.18533,
+      "close_try": 4418.18533,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752094800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4435.13089,
+      "close_try": 4435.13089,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752181200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4487.553036,
+      "close_try": 4487.553036,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752267600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4488.176423,
+      "close_try": 4488.176423,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752354000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4488.176423,
+      "close_try": 4488.176423,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752440400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4481.991941,
+      "close_try": 4481.991941,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752526800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4456.64914,
+      "close_try": 4456.64914,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752613200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4485.713985,
+      "close_try": 4485.713985,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752699600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4473.660112,
+      "close_try": 4473.660112,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752786000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4504.510747,
+      "close_try": 4504.510747,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752872400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4506.163481,
+      "close_try": 4506.163481,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1752958800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4506.163481,
+      "close_try": 4506.163481,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753045200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4567.258975,
+      "close_try": 4567.258975,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753131600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4617.034218,
+      "close_try": 4617.034218,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753218000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4560.303405,
+      "close_try": 4560.303405,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753304400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4495.715844,
+      "close_try": 4495.715844,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753390800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4503.419839,
+      "close_try": 4503.419839,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753477200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4504.910835,
+      "close_try": 4504.910835,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753563600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4504.910835,
+      "close_try": 4504.910835,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753650000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4474.613997,
+      "close_try": 4474.613997,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753736400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4500.891664,
+      "close_try": 4500.891664,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753822800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4423.954907,
+      "close_try": 4423.954907,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753909200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4453.044746,
+      "close_try": 4453.044746,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1753995600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4548.630556,
+      "close_try": 4548.630556,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754082000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4548.588636,
+      "close_try": 4548.588636,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754168400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4548.588636,
+      "close_try": 4548.588636,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754254800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4566.318489,
+      "close_try": 4566.318489,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754341200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4572.914511,
+      "close_try": 4572.914511,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754427600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4555.618341,
+      "close_try": 4555.618341,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754514000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4600.578744,
+      "close_try": 4600.578744,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754600400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4608.077236,
+      "close_try": 4608.077236,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754686800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4608.68818,
+      "close_try": 4608.68818,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754773200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4618.58751,
+      "close_try": 4618.58751,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754859600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4532.771216,
+      "close_try": 4532.771216,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1754946000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4541.43618,
+      "close_try": 4541.43618,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755032400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4555.259927,
+      "close_try": 4555.259927,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755118800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4539.340391,
+      "close_try": 4539.340391,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755205200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4542.385735,
+      "close_try": 4542.385735,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755291600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4541.732934,
+      "close_try": 4541.732934,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755378000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4541.732934,
+      "close_try": 4541.732934,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755464400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4539.03648,
+      "close_try": 4539.03648,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755550800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4516.711709,
+      "close_try": 4516.711709,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755637200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4564.994506,
+      "close_try": 4564.994506,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755723600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4551.589234,
+      "close_try": 4551.589234,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755810000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4589.22376,
+      "close_try": 4589.22376,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755896400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4590.072362,
+      "close_try": 4590.072362,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1755982800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4590.072362,
+      "close_try": 4590.072362,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756069200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4590.671359,
+      "close_try": 4590.671359,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756155600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4632.581733,
+      "close_try": 4632.581733,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756242000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4637.274135,
+      "close_try": 4637.274135,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756328400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4669.214126,
+      "close_try": 4669.214126,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756414800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4709.613135,
+      "close_try": 4709.613135,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756501200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4710.09219,
+      "close_try": 4710.09219,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756587600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4710.09219,
+      "close_try": 4710.09219,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756674000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4754.454259,
+      "close_try": 4754.454259,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756760400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4850.909533,
+      "close_try": 4850.909533,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756846800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4862.593942,
+      "close_try": 4862.593942,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1756933200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4850.124079,
+      "close_try": 4850.124079,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757019600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4915.955645,
+      "close_try": 4915.955645,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757106000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4915.984189,
+      "close_try": 4915.984189,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757192400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4917.725387,
+      "close_try": 4917.725387,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757278800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4984.377678,
+      "close_try": 4984.377678,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757365200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4973.498544,
+      "close_try": 4973.498544,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757451600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4993.963208,
+      "close_try": 4993.963208,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757538000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 4984.390146,
+      "close_try": 4984.390146,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757624400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5007.341727,
+      "close_try": 5007.341727,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757710800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5007.355487,
+      "close_try": 5007.355487,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757797200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5007.355487,
+      "close_try": 5007.355487,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757883600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5047.238793,
+      "close_try": 5047.238793,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1757970000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5057.94707,
+      "close_try": 5057.94707,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758056400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5043.403039,
+      "close_try": 5043.403039,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758142800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5027.484141,
+      "close_try": 5027.484141,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758229200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5100.354356,
+      "close_try": 5100.354356,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758315600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5101.177872,
+      "close_try": 5101.177872,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758402000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5101.177872,
+      "close_try": 5101.177872,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758488400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5180.702105,
+      "close_try": 5180.702105,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758574800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5213.18231,
+      "close_try": 5213.18231,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758661200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5178.865732,
+      "close_try": 5178.865732,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758747600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5200.596117,
+      "close_try": 5200.596117,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758834000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5187.638634,
+      "close_try": 5187.638634,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1758920400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5178.780259,
+      "close_try": 5178.780259,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759006800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5178.780259,
+      "close_try": 5178.780259,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759093200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5295.787878,
+      "close_try": 5295.787878,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759179600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5321.220868,
+      "close_try": 5321.220868,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759266000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5334.352957,
+      "close_try": 5334.352957,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759352400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5324.736238,
+      "close_try": 5324.736238,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759438800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5376.263171,
+      "close_try": 5376.263171,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759525200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5376.096376,
+      "close_try": 5376.096376,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759611600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5376.096376,
+      "close_try": 5376.096376,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759698000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5478.673071,
+      "close_try": 5478.673071,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759784400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5513.002644,
+      "close_try": 5513.002644,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759870800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5594.568917,
+      "close_try": 5594.568917,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1759957200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5505.467419,
+      "close_try": 5505.467419,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1760043600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5575.218597,
+      "close_try": 5575.218597,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1760130000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5576.246911,
+      "close_try": 5576.246911,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1760216400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5576.246911,
+      "close_try": 5576.246911,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1760302800,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5699.995247,
+      "close_try": 5699.995247,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1760389200,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5750.410651,
+      "close_try": 5750.410651,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1760475600,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5841.814115,
+      "close_try": 5841.814115,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1760562000,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 6004.882333,
+      "close_try": 6004.882333,
+      "close_usd": 0,
+      "volume": 0
+    },
+    {
+      "update_date": 1760648400,
+      "open": 0,
+      "highest": 0,
+      "lowest": 0,
+      "close": 5895.342425,
+      "close_try": 5895.342425,
+      "close_usd": 0,
+      "volume": 0
+    }
+  ]
+}
